@@ -57,4 +57,4 @@ MIT License (see `LICENSE`).
 
 ## Contact
 
-Anand Singh, Department of Earth Sciences, Indian Institute of Technology Bombay (anand.singh@iitb.ac.in).
+Nimatullah, Department of Earth Sciences, Indian Institute of Technology Bombay (nimatullahkhan24@gmail.com).
