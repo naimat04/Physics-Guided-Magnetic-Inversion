@@ -1,0 +1,1 @@
+{"K_MAX": 5, "N_HYP": 8, "CHI_RANGE": [0.02, 3.0], "Z_TOP_MAX": 1000.0, "H_RANGE": [30.0, 2000.0], "W_RANGE": [100.0, 1200.0], "BODY_MAX_DEPTH": 2000.0, "SHAPE": "field4", "ARCH": "res_se", "EMA": 0.999, "AUG": [800.0, true], "FIELD": [42.0, 12.0], "TRAIN": [500.0, [0.1, 2.0], true, 0.02, 100.0, 0.8, 0.3, 300.0]}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Physics-Guided Deep Learning for Magnetic Inversion Using Parametric Source Constraints"
+authors:
+  - name: "Nimatullah"
+    affiliation: "Indian Institute of Technology Bombay"
+  - family-names: "Sarkar"
+    given-names: "Kuldeep"
+    affiliation: "Indian Institute of Technology Bombay"
+  - family-names: "Maurya"
+    given-names: "Shreya"
+    affiliation: "Indian Institute of Technology Bombay"
+  - family-names: "Singh"
+    given-names: "Anand"
+    affiliation: "Indian Institute of Technology Bombay"
+license: MIT

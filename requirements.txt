@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+torch>=2.0
+simpeg==0.25.2
+discretize
+choclo
